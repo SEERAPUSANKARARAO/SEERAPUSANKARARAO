@@ -1,60 +1,60 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="104" viewBox="0 0 1280 104" role="img" aria-label="Recent Activity" font-family="'Segoe UI','SF Pro Display','Inter','Helvetica Neue',Helvetica,Arial,sans-serif">
-<title>Recent Activity</title><desc>Section 08: LIVE</desc>
+<title>Recent Activity</title><desc>Section 07: LIVE</desc>
 
 <defs>
-  <linearGradient id="sh08-bg" x1="0" y1="0" x2="1" y2="1">
+  <linearGradient id="sh07-bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#040814"/><stop offset="0.55" stop-color="#081226"/><stop offset="1" stop-color="#121A2B"/>
   </linearGradient>
-  <linearGradient id="sh08-accent" x1="0" y1="0" x2="1" y2="0">
+  <linearGradient id="sh07-accent" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="#3D7BFF"/><stop offset="0.6" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/>
   </linearGradient>
-  <linearGradient id="sh08-accent-v" x1="0" y1="0" x2="0" y2="1">
+  <linearGradient id="sh07-accent-v" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#3D7BFF"/>
   </linearGradient>
-  <radialGradient id="sh08-halo" cx="0.5" cy="0.5" r="0.5">
+  <radialGradient id="sh07-halo" cx="0.5" cy="0.5" r="0.5">
     <stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
   </radialGradient>
-  <filter id="sh08-glow" x="-30%" y="-30%" width="160%" height="160%">
+  <filter id="sh07-glow" x="-30%" y="-30%" width="160%" height="160%">
     <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
 </defs>
 
-<rect width="1280" height="104" rx="18" fill="url(#sh08-bg)"/>
+<rect width="1280" height="104" rx="18" fill="url(#sh07-bg)"/>
 <rect x="0.5" y="0.5" width="1279" height="103" rx="18" fill="none" stroke="#1B2C4F"/>
 
-<rect x="0" y="24" width="5" height="56" rx="2.5" fill="url(#sh08-accent-v)"/>
-<text x="44" y="38" font-size="13" letter-spacing="4" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">08  /  LIVE</text>
+<rect x="0" y="24" width="5" height="56" rx="2.5" fill="url(#sh07-accent-v)"/>
+<text x="44" y="38" font-size="13" letter-spacing="4" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">07  /  LIVE</text>
 <text x="44" y="82" font-size="38" font-weight="700" fill="#E8F0FF">Recent Activity</text>
-<line x1="1008.4" y1="40.7" x2="1083.5" y2="41.8" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1008.4" y1="40.7" x2="1077.2" y2="46.6" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1008.4" y1="40.7" x2="1076.4" y2="63.4" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="999.5" y1="65.0" x2="1083.5" y2="41.8" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="999.5" y1="65.0" x2="1077.2" y2="46.6" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="999.5" y1="65.0" x2="1076.4" y2="63.4" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1083.5" y1="41.8" x2="1159.9" y2="41.9" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1083.5" y1="41.8" x2="1152.1" y2="57.2" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1083.5" y1="41.8" x2="1152.1" y2="80.6" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1077.2" y1="46.6" x2="1159.9" y2="41.9" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1077.2" y1="46.6" x2="1152.1" y2="57.2" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1077.2" y1="46.6" x2="1152.1" y2="80.6" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1076.4" y1="63.4" x2="1159.9" y2="41.9" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1076.4" y1="63.4" x2="1152.1" y2="57.2" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1076.4" y1="63.4" x2="1152.1" y2="80.6" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1159.9" y1="41.9" x2="1237.0" y2="37.2" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1159.9" y1="41.9" x2="1227.5" y2="57.6" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1152.1" y1="57.2" x2="1237.0" y2="37.2" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1152.1" y1="57.2" x2="1227.5" y2="57.6" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1152.1" y1="80.6" x2="1237.0" y2="37.2" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1152.1" y1="80.6" x2="1227.5" y2="57.6" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<polyline points="1008.4,40.7 1083.5,41.8 1159.9,41.9 1237.0,37.2" fill="none" stroke="url(#sh08-accent)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" filter="url(#sh08-glow)" opacity="0.95"/>
-<circle cx="1008.4" cy="40.7" r="6.5" fill="#22D3EE" stroke="#3D7BFF" stroke-width="1.5"/>
-<circle cx="999.5" cy="65.0" r="4.6" fill="#081226" stroke="#22D3EE" stroke-width="1.5"/>
-<circle cx="1083.5" cy="41.8" r="6.5" fill="#22D3EE" stroke="#22D3EE" stroke-width="1.5"/>
-<circle cx="1077.2" cy="46.6" r="4.6" fill="#081226" stroke="#3D7BFF" stroke-width="1.5"/>
-<circle cx="1076.4" cy="63.4" r="4.6" fill="#081226" stroke="#22D3EE" stroke-width="1.5"/>
-<circle cx="1159.9" cy="41.9" r="6.5" fill="#22D3EE" stroke="#3D7BFF" stroke-width="1.5"/>
-<circle cx="1152.1" cy="57.2" r="4.6" fill="#081226" stroke="#22D3EE" stroke-width="1.5"/>
-<circle cx="1152.1" cy="80.6" r="4.6" fill="#081226" stroke="#3D7BFF" stroke-width="1.5"/>
-<circle cx="1237.0" cy="37.2" r="6.5" fill="#22D3EE" stroke="#22D3EE" stroke-width="1.5"/>
-<circle cx="1227.5" cy="57.6" r="4.6" fill="#081226" stroke="#3D7BFF" stroke-width="1.5"/>
+<line x1="992.2" y1="37.8" x2="1078.9" y2="23.0" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="992.2" y1="37.8" x2="1070.5" y2="56.7" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="992.2" y1="37.8" x2="1072.4" y2="76.7" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="993.0" y1="69.5" x2="1078.9" y2="23.0" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="993.0" y1="69.5" x2="1070.5" y2="56.7" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="993.0" y1="69.5" x2="1072.4" y2="76.7" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1078.9" y1="23.0" x2="1159.7" y2="32.1" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1078.9" y1="23.0" x2="1163.7" y2="54.1" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1078.9" y1="23.0" x2="1158.7" y2="70.0" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1070.5" y1="56.7" x2="1159.7" y2="32.1" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1070.5" y1="56.7" x2="1163.7" y2="54.1" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1070.5" y1="56.7" x2="1158.7" y2="70.0" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1072.4" y1="76.7" x2="1159.7" y2="32.1" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1072.4" y1="76.7" x2="1163.7" y2="54.1" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1072.4" y1="76.7" x2="1158.7" y2="70.0" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1159.7" y1="32.1" x2="1231.5" y2="32.3" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1159.7" y1="32.1" x2="1234.6" y2="62.0" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1163.7" y1="54.1" x2="1231.5" y2="32.3" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1163.7" y1="54.1" x2="1234.6" y2="62.0" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1158.7" y1="70.0" x2="1231.5" y2="32.3" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1158.7" y1="70.0" x2="1234.6" y2="62.0" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<polyline points="993.0,69.5 1070.5,56.7 1158.7,70.0 1234.6,62.0" fill="none" stroke="url(#sh07-accent)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" filter="url(#sh07-glow)" opacity="0.95"/>
+<circle cx="992.2" cy="37.8" r="4.6" fill="#081226" stroke="#3D7BFF" stroke-width="1.5"/>
+<circle cx="993.0" cy="69.5" r="6.5" fill="#22D3EE" stroke="#22D3EE" stroke-width="1.5"/>
+<circle cx="1078.9" cy="23.0" r="4.6" fill="#081226" stroke="#22D3EE" stroke-width="1.5"/>
+<circle cx="1070.5" cy="56.7" r="6.5" fill="#22D3EE" stroke="#3D7BFF" stroke-width="1.5"/>
+<circle cx="1072.4" cy="76.7" r="4.6" fill="#081226" stroke="#22D3EE" stroke-width="1.5"/>
+<circle cx="1159.7" cy="32.1" r="4.6" fill="#081226" stroke="#3D7BFF" stroke-width="1.5"/>
+<circle cx="1163.7" cy="54.1" r="4.6" fill="#081226" stroke="#22D3EE" stroke-width="1.5"/>
+<circle cx="1158.7" cy="70.0" r="6.5" fill="#22D3EE" stroke="#3D7BFF" stroke-width="1.5"/>
+<circle cx="1231.5" cy="32.3" r="4.6" fill="#081226" stroke="#22D3EE" stroke-width="1.5"/>
+<circle cx="1234.6" cy="62.0" r="6.5" fill="#22D3EE" stroke="#3D7BFF" stroke-width="1.5"/>
 </svg>

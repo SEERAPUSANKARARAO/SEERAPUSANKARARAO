@@ -5,7 +5,6 @@
 <p>
 <a href="#about">About</a> ·
 <a href="#build">What I build</a> ·
-<a href="#arsenal">Arsenal</a> ·
 <a href="#genai">GenAI</a> ·
 <a href="#projects">Projects</a> ·
 <a href="#interests">Interests</a> ·
@@ -35,25 +34,8 @@ Hi, I'm **Sankara Rao**, an AI engineer working on generative and agentic AI for
 
 <p align="center"><img src="assets/illustrations/what-i-build.svg" width="100%" alt="Six capability areas: grounded document AI, agentic workflows, enterprise backends, forecasting and scoring, computer vision apps, intelligent automation."></p>
 
-<a name="arsenal"></a>
-<img src="assets/banner/section-arsenal.svg" width="100%" alt="Section 03, stack: Technical arsenal">
-
-<p align="center"><img src="assets/illustrations/arsenal.svg" width="100%" alt="Technical arsenal grouped by area. The same list is available as text below."></p>
-
-<details>
-<summary>The same list as text</summary>
-
-- **Generative AI and agents:** LLM tool use, RAG, hybrid retrieval, agent orchestration, guardrails and validators, prompt-injection defense, LLM evaluation, LLM provider failover
-- **Retrieval and data stores:** FAISS, Pinecone, BM25, TF-IDF, LangChain, PostgreSQL, MySQL, SQLite
-- **ML and computer vision:** PyTorch, scikit-learn, pandas, forecasting, explainable scoring, ranking, YOLOv8, OpenCV, DeepFace
-- **Backend and systems:** Python, FastAPI, Pydantic, SQLAlchemy, Alembic, REST and SSE streaming, JWT and RBAC, pytest, sqlglot
-- **Frontend and product:** Next.js, React, TypeScript, Tailwind CSS, Vite, Streamlit, approval-gated workflows
-- **Delivery and operations:** Docker, Docker Compose, Hugging Face Spaces, Vercel, MLflow, browser-checked end-to-end tests
-
-</details>
-
 <a name="genai"></a>
-<img src="assets/banner/section-genai.svg" width="100%" alt="Section 04, specialization: AI, ML and GenAI">
+<img src="assets/banner/section-genai.svg" width="100%" alt="Section 03, specialization: AI, ML and GenAI">
 
 I specialize in making LLM systems **trustworthy enough for enterprise use**. Each point below links to code that shows it.
 
@@ -69,7 +51,7 @@ I specialize in making LLM systems **trustworthy enough for enterprise use**. Ea
 <p align="center"><img src="assets/illustrations/system-stack.svg" width="100%" alt="The model is one layer of six: product and UI, APIs and services, guardrails and validators, reasoning, retrieval and memory, data and ingestion, with evaluation across all of them."></p>
 
 <a name="projects"></a>
-<img src="assets/banner/section-projects.svg" width="100%" alt="Section 05, selected work: Featured projects">
+<img src="assets/banner/section-projects.svg" width="100%" alt="Section 04, selected work: Featured projects">
 
 Public repositories link out. Private work is summarized without confidential detail.
 
@@ -214,7 +196,7 @@ flowchart LR
 | [**Customer Service OpenEnv**](https://github.com/SEERAPUSANKARARAO/customer-service-env) | An OpenEnv environment for training and evaluating AI customer-support agents. |
 
 <a name="interests"></a>
-<img src="assets/banner/section-interests.svg" width="100%" alt="Section 06, curiosity: Engineering interests">
+<img src="assets/banner/section-interests.svg" width="100%" alt="Section 05, curiosity: Engineering interests">
 
 - **Trustworthy generation.** Citations, validators and "cannot confirm" as a first-class answer.
 - **Evaluating LLM systems.** Golden sets, independent audits, and honest reporting of what a number does and does not show.
@@ -224,7 +206,7 @@ flowchart LR
 - **AI for small businesses in India.** Merchants, MSMEs and the tools they already use.
 
 <a name="stats"></a>
-<img src="assets/banner/section-stats.svg" width="100%" alt="Section 07, numbers: GitHub statistics">
+<img src="assets/banner/section-stats.svg" width="100%" alt="Section 06, numbers: GitHub statistics">
 
 <p align="center"><img src="assets/stats/overview.svg" width="100%" alt="GitHub overview: public repositories, contributions, commits, repositories with commits and days with activity over the last twelve months."></p>
 
@@ -233,7 +215,7 @@ flowchart LR
 <sub>Generated from the GitHub API by a scheduled workflow and stored in this repository, so nothing depends on a third-party widget. Counts are public activity only; the language chart excludes notebooks.</sub>
 
 <a name="activity"></a>
-<img src="assets/banner/section-activity.svg" width="100%" alt="Section 08, live: Recent activity">
+<img src="assets/banner/section-activity.svg" width="100%" alt="Section 07, live: Recent activity">
 
 <p align="center"><img src="assets/stats/contributions.svg" width="100%" alt="Contribution heatmap for the last twelve months."></p>
 
@@ -250,7 +232,7 @@ flowchart LR
 <!--RECENT_END-->
 
 <a name="connect"></a>
-<img src="assets/banner/section-connect.svg" width="100%" alt="Section 09, contact: Connect">
+<img src="assets/banner/section-connect.svg" width="100%" alt="Section 08, contact: Connect">
 
 <p align="center">
 <a href="https://github.com/SEERAPUSANKARARAO"><img src="assets/icons/btn-github.svg" width="300" alt="github.com/SEERAPUSANKARARAO"></a>

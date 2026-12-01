@@ -251,7 +251,7 @@ def button(slug: str, label: str, width: int) -> None:
     write(f"icons/btn-{slug}.svg", "\n".join(s))
 
 
-# --------------------------------------------------------------------------- what I build / arsenal
+# --------------------------------------------------------------------------- what I build
 def what_i_build() -> None:
     """Six capability cards."""
     cards = [
@@ -276,39 +276,6 @@ def what_i_build() -> None:
             s.append(f'<text x="{x + 28}" y="{y + 144 + j * 24}" font-size="17" fill="{MUTED}">{esc(line)}</text>')
     s.append("</svg>\n")
     write("illustrations/what-i-build.svg", "\n".join(s))
-
-
-ARSENAL = [
-    ("GENERATIVE AI & AGENTS", ["LLM tool use", "RAG", "Hybrid retrieval", "Agent orchestration", "Guardrails & validators", "Prompt-injection defense", "LLM evaluation", "LLM provider failover"]),
-    ("RETRIEVAL & DATA STORES", ["FAISS", "Pinecone", "BM25", "TF-IDF", "LangChain", "PostgreSQL", "MySQL", "SQLite"]),
-    ("ML & COMPUTER VISION", ["PyTorch", "scikit-learn", "pandas", "Forecasting", "Explainable scoring", "Ranking", "YOLOv8", "OpenCV", "DeepFace"]),
-    ("BACKEND & SYSTEMS", ["Python", "FastAPI", "Pydantic", "SQLAlchemy", "Alembic", "REST & SSE streaming", "JWT & RBAC", "pytest", "sqlglot"]),
-    ("FRONTEND & PRODUCT", ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vite", "Streamlit", "Approval-gated workflows"]),
-    ("DELIVERY & OPERATIONS", ["Docker", "Docker Compose", "Hugging Face Spaces", "Vercel", "MLflow", "Browser-checked e2e tests"]),
-]
-
-
-def arsenal() -> None:
-    """Grouped skill chips; every item appears in a repository's code or dependencies."""
-    cw, gap, pad = 384, 24, 22
-    layouts = []
-    for title, labels in ARSENAL:
-        svg, bottom = flow_chips(0, 0, cw - 2 * pad, labels, size=16)
-        layouts.append((title, labels, bottom))
-    row_h = [max(layouts[i][2] for i in range(r * 3, r * 3 + 3)) + 68 + 26 for r in range(2)]
-    w, h, u = 1280, int(row_h[0] + row_h[1] + gap + 40), "ars"
-    s = [T.svg_open(w, h, "Technical arsenal", "Skills grouped by area"), T.common_defs(u)]
-    for i, (title, labels, _) in enumerate(layouts):
-        r, c = divmod(i, 3)
-        x = 40 + c * (cw + gap)
-        y = 20 + (0 if r == 0 else row_h[0] + gap)
-        s.append(f'<rect x="{x}" y="{y}" width="{cw}" height="{row_h[r]:.0f}" rx="18" fill="url(#{u}-bg)" stroke="{LINE}"/>')
-        s.append(f'<rect x="{x + pad}" y="{y + 24}" width="22" height="3" rx="1.5" fill="url(#{u}-accent)"/>')
-        s.append(f'<text x="{x + pad}" y="{y + 50}" font-size="14" letter-spacing="2.5" fill="{CYAN}" font-family="{MONO}">{esc(title)}</text>')
-        chips, _ = flow_chips(x + pad, y + 68, cw - 2 * pad, labels, size=16)
-        s.append(chips)
-    s.append("</svg>\n")
-    write("illustrations/arsenal.svg", "\n".join(s))
 
 
 # --------------------------------------------------------------------------- concept illustrations
@@ -553,20 +520,18 @@ def main() -> None:
     for slug, num, kicker, title in [
         ("about", "01", "PROFILE", "About Me"),
         ("build", "02", "CAPABILITIES", "What I Build"),
-        ("arsenal", "03", "STACK", "Technical Arsenal"),
-        ("genai", "04", "SPECIALIZATION", "AI, ML & GenAI"),
-        ("projects", "05", "SELECTED WORK", "Featured Projects"),
-        ("interests", "06", "CURIOSITY", "Engineering Interests"),
-        ("stats", "07", "NUMBERS", "GitHub Statistics"),
-        ("activity", "08", "LIVE", "Recent Activity"),
-        ("connect", "09", "CONTACT", "Connect"),
+        ("genai", "03", "SPECIALIZATION", "AI, ML & GenAI"),
+        ("projects", "04", "SELECTED WORK", "Featured Projects"),
+        ("interests", "05", "CURIOSITY", "Engineering Interests"),
+        ("stats", "06", "NUMBERS", "GitHub Statistics"),
+        ("activity", "07", "LIVE", "Recent Activity"),
+        ("connect", "08", "CONTACT", "Connect"),
     ]:
         section_header(slug, num, kicker, title)
     icon_files()
     button("github", "github.com/SEERAPUSANKARARAO", 380)
     button("repositories", "Browse all repositories", 320)
     what_i_build()
-    arsenal()
     agentic_loop()
     system_stack()
     for p in PROJECTS:

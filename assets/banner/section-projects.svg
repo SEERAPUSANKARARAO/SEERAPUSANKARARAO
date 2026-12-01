@@ -1,60 +1,60 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="104" viewBox="0 0 1280 104" role="img" aria-label="Featured Projects" font-family="'Segoe UI','SF Pro Display','Inter','Helvetica Neue',Helvetica,Arial,sans-serif">
-<title>Featured Projects</title><desc>Section 05: SELECTED WORK</desc>
+<title>Featured Projects</title><desc>Section 04: SELECTED WORK</desc>
 
 <defs>
-  <linearGradient id="sh05-bg" x1="0" y1="0" x2="1" y2="1">
+  <linearGradient id="sh04-bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#040814"/><stop offset="0.55" stop-color="#081226"/><stop offset="1" stop-color="#121A2B"/>
   </linearGradient>
-  <linearGradient id="sh05-accent" x1="0" y1="0" x2="1" y2="0">
+  <linearGradient id="sh04-accent" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="#3D7BFF"/><stop offset="0.6" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/>
   </linearGradient>
-  <linearGradient id="sh05-accent-v" x1="0" y1="0" x2="0" y2="1">
+  <linearGradient id="sh04-accent-v" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#3D7BFF"/>
   </linearGradient>
-  <radialGradient id="sh05-halo" cx="0.5" cy="0.5" r="0.5">
+  <radialGradient id="sh04-halo" cx="0.5" cy="0.5" r="0.5">
     <stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
   </radialGradient>
-  <filter id="sh05-glow" x="-30%" y="-30%" width="160%" height="160%">
+  <filter id="sh04-glow" x="-30%" y="-30%" width="160%" height="160%">
     <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
 </defs>
 
-<rect width="1280" height="104" rx="18" fill="url(#sh05-bg)"/>
+<rect width="1280" height="104" rx="18" fill="url(#sh04-bg)"/>
 <rect x="0.5" y="0.5" width="1279" height="103" rx="18" fill="none" stroke="#1B2C4F"/>
 
-<rect x="0" y="24" width="5" height="56" rx="2.5" fill="url(#sh05-accent-v)"/>
-<text x="44" y="38" font-size="13" letter-spacing="4" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">05  /  SELECTED WORK</text>
+<rect x="0" y="24" width="5" height="56" rx="2.5" fill="url(#sh04-accent-v)"/>
+<text x="44" y="38" font-size="13" letter-spacing="4" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">04  /  SELECTED WORK</text>
 <text x="44" y="82" font-size="38" font-weight="700" fill="#E8F0FF">Featured Projects</text>
-<line x1="1000.9" y1="44.5" x2="1074.8" y2="41.3" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1000.9" y1="44.5" x2="1079.9" y2="56.9" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1000.9" y1="44.5" x2="1083.3" y2="80.6" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1004.5" y1="71.8" x2="1074.8" y2="41.3" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1004.5" y1="71.8" x2="1079.9" y2="56.9" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1004.5" y1="71.8" x2="1083.3" y2="80.6" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1074.8" y1="41.3" x2="1153.3" y2="29.3" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1074.8" y1="41.3" x2="1161.2" y2="53.7" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1074.8" y1="41.3" x2="1161.8" y2="69.3" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1079.9" y1="56.9" x2="1153.3" y2="29.3" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1079.9" y1="56.9" x2="1161.2" y2="53.7" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1079.9" y1="56.9" x2="1161.8" y2="69.3" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1083.3" y1="80.6" x2="1153.3" y2="29.3" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1083.3" y1="80.6" x2="1161.2" y2="53.7" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1083.3" y1="80.6" x2="1161.8" y2="69.3" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1153.3" y1="29.3" x2="1244.2" y2="29.7" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1153.3" y1="29.3" x2="1240.0" y2="62.0" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1161.2" y1="53.7" x2="1244.2" y2="29.7" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1161.2" y1="53.7" x2="1240.0" y2="62.0" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1161.8" y1="69.3" x2="1244.2" y2="29.7" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<line x1="1161.8" y1="69.3" x2="1240.0" y2="62.0" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
-<polyline points="1000.9,44.5 1079.9,56.9 1161.8,69.3 1240.0,62.0" fill="none" stroke="url(#sh05-accent)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" filter="url(#sh05-glow)" opacity="0.95"/>
-<circle cx="1000.9" cy="44.5" r="6.5" fill="#22D3EE" stroke="#3D7BFF" stroke-width="1.5"/>
-<circle cx="1004.5" cy="71.8" r="4.6" fill="#081226" stroke="#22D3EE" stroke-width="1.5"/>
-<circle cx="1074.8" cy="41.3" r="4.6" fill="#081226" stroke="#22D3EE" stroke-width="1.5"/>
-<circle cx="1079.9" cy="56.9" r="6.5" fill="#22D3EE" stroke="#3D7BFF" stroke-width="1.5"/>
-<circle cx="1083.3" cy="80.6" r="4.6" fill="#081226" stroke="#22D3EE" stroke-width="1.5"/>
-<circle cx="1153.3" cy="29.3" r="4.6" fill="#081226" stroke="#3D7BFF" stroke-width="1.5"/>
-<circle cx="1161.2" cy="53.7" r="4.6" fill="#081226" stroke="#22D3EE" stroke-width="1.5"/>
-<circle cx="1161.8" cy="69.3" r="6.5" fill="#22D3EE" stroke="#3D7BFF" stroke-width="1.5"/>
-<circle cx="1244.2" cy="29.7" r="4.6" fill="#081226" stroke="#22D3EE" stroke-width="1.5"/>
-<circle cx="1240.0" cy="62.0" r="6.5" fill="#22D3EE" stroke="#3D7BFF" stroke-width="1.5"/>
+<line x1="993.0" y1="32.1" x2="1072.1" y2="31.3" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="993.0" y1="32.1" x2="1077.2" y2="46.3" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="993.0" y1="32.1" x2="1076.7" y2="78.8" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1001.8" y1="58.1" x2="1072.1" y2="31.3" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1001.8" y1="58.1" x2="1077.2" y2="46.3" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1001.8" y1="58.1" x2="1076.7" y2="78.8" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1072.1" y1="31.3" x2="1150.7" y2="25.8" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1072.1" y1="31.3" x2="1148.8" y2="46.8" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1072.1" y1="31.3" x2="1150.0" y2="81.7" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1077.2" y1="46.3" x2="1150.7" y2="25.8" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1077.2" y1="46.3" x2="1148.8" y2="46.8" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1077.2" y1="46.3" x2="1150.0" y2="81.7" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1076.7" y1="78.8" x2="1150.7" y2="25.8" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1076.7" y1="78.8" x2="1148.8" y2="46.8" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1076.7" y1="78.8" x2="1150.0" y2="81.7" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1150.7" y1="25.8" x2="1232.7" y2="49.3" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1150.7" y1="25.8" x2="1229.3" y2="72.6" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1148.8" y1="46.8" x2="1232.7" y2="49.3" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1148.8" y1="46.8" x2="1229.3" y2="72.6" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1150.0" y1="81.7" x2="1232.7" y2="49.3" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1150.0" y1="81.7" x2="1229.3" y2="72.6" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<polyline points="1001.8,58.1 1076.7,78.8 1150.7,25.8 1229.3,72.6" fill="none" stroke="url(#sh04-accent)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" filter="url(#sh04-glow)" opacity="0.95"/>
+<circle cx="993.0" cy="32.1" r="4.6" fill="#081226" stroke="#3D7BFF" stroke-width="1.5"/>
+<circle cx="1001.8" cy="58.1" r="6.5" fill="#22D3EE" stroke="#22D3EE" stroke-width="1.5"/>
+<circle cx="1072.1" cy="31.3" r="4.6" fill="#081226" stroke="#22D3EE" stroke-width="1.5"/>
+<circle cx="1077.2" cy="46.3" r="4.6" fill="#081226" stroke="#3D7BFF" stroke-width="1.5"/>
+<circle cx="1076.7" cy="78.8" r="6.5" fill="#22D3EE" stroke="#22D3EE" stroke-width="1.5"/>
+<circle cx="1150.7" cy="25.8" r="6.5" fill="#22D3EE" stroke="#3D7BFF" stroke-width="1.5"/>
+<circle cx="1148.8" cy="46.8" r="4.6" fill="#081226" stroke="#22D3EE" stroke-width="1.5"/>
+<circle cx="1150.0" cy="81.7" r="4.6" fill="#081226" stroke="#3D7BFF" stroke-width="1.5"/>
+<circle cx="1232.7" cy="49.3" r="4.6" fill="#081226" stroke="#22D3EE" stroke-width="1.5"/>
+<circle cx="1229.3" cy="72.6" r="6.5" fill="#22D3EE" stroke="#3D7BFF" stroke-width="1.5"/>
 </svg>

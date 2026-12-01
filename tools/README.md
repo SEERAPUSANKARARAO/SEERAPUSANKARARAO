@@ -5,7 +5,7 @@ Everything visual in the profile is generated, so it stays consistent and is eas
 | File | Purpose |
 |---|---|
 | `theme.py` | Palette, type stacks and SVG helpers shared by every generator. Change a colour here and rebuild. |
-| `build_assets.py` | Draws the hero banner, section bars, icons, skills panel, six project cards, two concept diagrams, buttons and the signature into `assets/`. |
+| `build_assets.py` | Draws the hero banner, section bars, icons, six project cards, two concept diagrams, buttons and the signature into `assets/`. |
 | `generate_stats.py` | Reads the GitHub API and writes `assets/stats/*.svg` plus the "Recently pushed" table in `README.md`. |
 
 ```bash
@@ -18,6 +18,6 @@ API call fails, the existing files are kept.
 
 ## Editing content
 
-- **Project cards and skills:** edit `PROJECTS` and `ARSENAL` in `build_assets.py`, then rebuild.
+- **Project cards:** edit `PROJECTS` in `build_assets.py`, then rebuild.
 - **Everything else:** edit `README.md` directly. Keep the `<!--RECENT_START-->` and `<!--RECENT_END-->` markers; the workflow rewrites what is between them.
-- **Rule for new claims:** each skill, number or capability should be traceable to code or documentation in a repository.
+- **Rule for new claims:** each number or capability should be traceable to code or documentation in a repository.
