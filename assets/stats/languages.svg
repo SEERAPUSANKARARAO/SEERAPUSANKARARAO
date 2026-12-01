@@ -26,16 +26,16 @@
 <text x="1160" y="44" font-size="12" text-anchor="end" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">by code size · public, non-fork repos · notebooks excluded · 2026-12-01</text>
 <text x="40" y="98" font-size="17" fill="#E8F0FF">Python</text>
 <rect x="230" y="84" width="800" height="18" rx="9" fill="#0B1730" stroke="#1B2C4F"/>
-<rect x="230" y="84" width="618" height="18" rx="9" fill="url(#lg-accent)"/>
-<text x="1054" y="99" font-size="16" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">77.2%</text>
+<rect x="230" y="84" width="619" height="18" rx="9" fill="url(#lg-accent)"/>
+<text x="1054" y="99" font-size="16" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">77.4%</text>
 <text x="40" y="144" font-size="17" fill="#E8F0FF">TypeScript</text>
 <rect x="230" y="130" width="800" height="18" rx="9" fill="#0B1730" stroke="#1B2C4F"/>
-<rect x="230" y="130" width="141" height="18" rx="9" fill="url(#lg-accent)"/>
-<text x="1054" y="145" font-size="16" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">17.6%</text>
+<rect x="230" y="130" width="140" height="18" rx="9" fill="url(#lg-accent)"/>
+<text x="1054" y="145" font-size="16" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">17.5%</text>
 <text x="40" y="190" font-size="17" fill="#E8F0FF">JavaScript</text>
 <rect x="230" y="176" width="800" height="18" rx="9" fill="#0B1730" stroke="#1B2C4F"/>
-<rect x="230" y="176" width="28" height="18" rx="9" fill="url(#lg-accent)"/>
-<text x="1054" y="191" font-size="16" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">3.5%</text>
+<rect x="230" y="176" width="27" height="18" rx="9" fill="url(#lg-accent)"/>
+<text x="1054" y="191" font-size="16" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">3.4%</text>
 <text x="40" y="236" font-size="17" fill="#E8F0FF">CSS</text>
 <rect x="230" y="222" width="800" height="18" rx="9" fill="#0B1730" stroke="#1B2C4F"/>
 <rect x="230" y="222" width="8" height="18" rx="9" fill="url(#lg-accent)"/>
