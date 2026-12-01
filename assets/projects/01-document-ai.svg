@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="306" viewBox="0 0 1280 306" role="img" aria-label="Enterprise Document AI &amp; Compliance Automation" font-family="'Segoe UI','SF Pro Display','Inter','Helvetica Neue',Helvetica,Arial,sans-serif">
+<title>Enterprise Document AI &amp; Compliance Automation</title><desc>Drafts RFP answers only from approved sources, cites every claim and lets a person approve each one.</desc>
+
+<defs>
+  <linearGradient id="pc01-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#040814"/><stop offset="0.55" stop-color="#081226"/><stop offset="1" stop-color="#121A2B"/>
+  </linearGradient>
+  <linearGradient id="pc01-accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#3D7BFF"/><stop offset="0.6" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/>
+  </linearGradient>
+  <linearGradient id="pc01-accent-v" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#3D7BFF"/>
+  </linearGradient>
+  <radialGradient id="pc01-halo" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="pc01-glow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+
+<rect width="1280" height="306" rx="22" fill="url(#pc01-bg)"/>
+<rect x="0.5" y="0.5" width="1279" height="305" rx="22" fill="none" stroke="#1B2C4F"/>
+
+<text x="44" y="150" font-size="132" font-weight="800" fill="none" stroke="url(#pc01-accent)" stroke-width="2" stroke-opacity="0.9">01</text>
+<text x="250" y="92" font-size="34" font-weight="700" fill="#E8F0FF">Enterprise Document AI</text>
+<text x="250" y="134" font-size="34" font-weight="700" fill="#E8F0FF">&amp; Compliance Automation</text>
+<text x="250" y="180" font-size="18" fill="#8CA0C4">Drafts RFP answers only from approved sources, cites every claim</text>
+<text x="250" y="206" font-size="18" fill="#8CA0C4">and lets a person approve each one.</text>
+<rect x="250" y="26" width="176" height="26" rx="13" fill="none" stroke="#22D3EE" stroke-opacity="0.7"/>
+<text x="338" y="44" font-size="13" letter-spacing="2" text-anchor="middle" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">PUBLIC REPOSITORY</text>
+<rect x="250" y="236" width="75" height="30" rx="15" fill="#0B1730" stroke="#3D7BFF" stroke-opacity="0.55"/><text x="287" y="256" font-size="15" text-anchor="middle" fill="#E8F0FF">Python</text><rect x="335" y="236" width="83" height="30" rx="15" fill="#0B1730" stroke="#3D7BFF" stroke-opacity="0.55"/><text x="376" y="256" font-size="15" text-anchor="middle" fill="#E8F0FF">FastAPI</text><rect x="427" y="236" width="156" height="30" rx="15" fill="#0B1730" stroke="#3D7BFF" stroke-opacity="0.55"/><text x="505" y="256" font-size="15" text-anchor="middle" fill="#E8F0FF">Hybrid retrieval</text><rect x="593" y="236" width="115" height="30" rx="15" fill="#0B1730" stroke="#3D7BFF" stroke-opacity="0.55"/><text x="650" y="256" font-size="15" text-anchor="middle" fill="#E8F0FF">LLM gateway</text><rect x="718" y="236" width="115" height="30" rx="15" fill="#0B1730" stroke="#3D7BFF" stroke-opacity="0.55"/><text x="776" y="256" font-size="15" text-anchor="middle" fill="#E8F0FF">XLSX / DOCX</text>
+<g><rect x="976" y="66" width="150" height="150" rx="12" fill="#0B1730" stroke="#1B2C4F" stroke-opacity="0.55"/><rect x="956" y="80" width="150" height="150" rx="12" fill="#0B1730" stroke="#1B2C4F" stroke-opacity="0.55"/><rect x="936" y="94" width="150" height="150" rx="12" fill="#0B1730" stroke="#22D3EE" stroke-opacity="0.9"/><rect x="954" y="122" width="110" height="8" rx="4" fill="#1B2C4F"/><rect x="954" y="146" width="90" height="8" rx="4" fill="#1B2C4F"/><rect x="954" y="170" width="120" height="8" rx="4" fill="url(#pc01-accent)"/><rect x="954" y="194" width="70" height="8" rx="4" fill="#1B2C4F"/><rect x="1030" y="159" width="34" height="20" rx="6" fill="#081226" stroke="#22D3EE"/><text x="1047" y="174" font-size="13" text-anchor="middle" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">[1]</text><circle cx="1086" cy="94" r="16" fill="#081226" stroke="#8B5CF6" stroke-width="2"/><path d="M1078 94l5 5 9-10" fill="none" stroke="#8B5CF6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

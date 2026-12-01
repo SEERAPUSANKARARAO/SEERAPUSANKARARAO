@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="56" viewBox="0 0 320 56" role="img" aria-label="Browse all repositories" font-family="'Segoe UI','SF Pro Display','Inter','Helvetica Neue',Helvetica,Arial,sans-serif">
+<title>Browse all repositories</title>
+
+<defs>
+  <linearGradient id="bt-repositories-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#040814"/><stop offset="0.55" stop-color="#081226"/><stop offset="1" stop-color="#121A2B"/>
+  </linearGradient>
+  <linearGradient id="bt-repositories-accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#3D7BFF"/><stop offset="0.6" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/>
+  </linearGradient>
+  <linearGradient id="bt-repositories-accent-v" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#3D7BFF"/>
+  </linearGradient>
+  <radialGradient id="bt-repositories-halo" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="bt-repositories-glow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+
+<rect x="1" y="1" width="318" height="54" rx="28" fill="#0B1730" stroke="url(#bt-repositories-accent)" stroke-width="1.6"/>
+<text x="148" y="35" font-size="17" font-weight="600" text-anchor="middle" fill="#E8F0FF">Browse all repositories</text>
+<path d="M276 28h16m-6-6 6 6-6 6" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

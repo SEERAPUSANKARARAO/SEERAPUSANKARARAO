@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="104" viewBox="0 0 1280 104" role="img" aria-label="What I Build" font-family="'Segoe UI','SF Pro Display','Inter','Helvetica Neue',Helvetica,Arial,sans-serif">
+<title>What I Build</title><desc>Section 02: CAPABILITIES</desc>
+
+<defs>
+  <linearGradient id="sh02-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#040814"/><stop offset="0.55" stop-color="#081226"/><stop offset="1" stop-color="#121A2B"/>
+  </linearGradient>
+  <linearGradient id="sh02-accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#3D7BFF"/><stop offset="0.6" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/>
+  </linearGradient>
+  <linearGradient id="sh02-accent-v" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#3D7BFF"/>
+  </linearGradient>
+  <radialGradient id="sh02-halo" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="sh02-glow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+
+<rect width="1280" height="104" rx="18" fill="url(#sh02-bg)"/>
+<rect x="0.5" y="0.5" width="1279" height="103" rx="18" fill="none" stroke="#1B2C4F"/>
+
+<rect x="0" y="24" width="5" height="56" rx="2.5" fill="url(#sh02-accent-v)"/>
+<text x="44" y="38" font-size="13" letter-spacing="4" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">02  /  CAPABILITIES</text>
+<text x="44" y="82" font-size="38" font-weight="700" fill="#E8F0FF">What I Build</text>
+<line x1="992.9" y1="43.6" x2="1074.5" y2="27.1" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="992.9" y1="43.6" x2="1082.9" y2="55.2" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="992.9" y1="43.6" x2="1075.1" y2="75.7" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1002.7" y1="73.3" x2="1074.5" y2="27.1" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1002.7" y1="73.3" x2="1082.9" y2="55.2" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1002.7" y1="73.3" x2="1075.1" y2="75.7" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1074.5" y1="27.1" x2="1155.5" y2="37.6" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1074.5" y1="27.1" x2="1150.5" y2="46.5" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1074.5" y1="27.1" x2="1164.6" y2="69.2" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1082.9" y1="55.2" x2="1155.5" y2="37.6" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1082.9" y1="55.2" x2="1150.5" y2="46.5" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1082.9" y1="55.2" x2="1164.6" y2="69.2" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1075.1" y1="75.7" x2="1155.5" y2="37.6" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1075.1" y1="75.7" x2="1150.5" y2="46.5" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1075.1" y1="75.7" x2="1164.6" y2="69.2" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1155.5" y1="37.6" x2="1231.7" y2="45.6" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1155.5" y1="37.6" x2="1238.4" y2="57.5" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1150.5" y1="46.5" x2="1231.7" y2="45.6" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1150.5" y1="46.5" x2="1238.4" y2="57.5" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1164.6" y1="69.2" x2="1231.7" y2="45.6" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1164.6" y1="69.2" x2="1238.4" y2="57.5" stroke="#3D7BFF" stroke-opacity="0.22" stroke-width="1"/>
+<polyline points="1002.7,73.3 1074.5,27.1 1155.5,37.6 1231.7,45.6" fill="none" stroke="url(#sh02-accent)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" filter="url(#sh02-glow)" opacity="0.95"/>
+<circle cx="992.9" cy="43.6" r="4.6" fill="#081226" stroke="#3D7BFF" stroke-width="1.5"/>
+<circle cx="1002.7" cy="73.3" r="6.5" fill="#22D3EE" stroke="#22D3EE" stroke-width="1.5"/>
+<circle cx="1074.5" cy="27.1" r="6.5" fill="#22D3EE" stroke="#22D3EE" stroke-width="1.5"/>
+<circle cx="1082.9" cy="55.2" r="4.6" fill="#081226" stroke="#3D7BFF" stroke-width="1.5"/>
+<circle cx="1075.1" cy="75.7" r="4.6" fill="#081226" stroke="#22D3EE" stroke-width="1.5"/>
+<circle cx="1155.5" cy="37.6" r="6.5" fill="#22D3EE" stroke="#3D7BFF" stroke-width="1.5"/>
+<circle cx="1150.5" cy="46.5" r="4.6" fill="#081226" stroke="#22D3EE" stroke-width="1.5"/>
+<circle cx="1164.6" cy="69.2" r="4.6" fill="#081226" stroke="#3D7BFF" stroke-width="1.5"/>
+<circle cx="1231.7" cy="45.6" r="6.5" fill="#22D3EE" stroke="#22D3EE" stroke-width="1.5"/>
+<circle cx="1238.4" cy="57.5" r="4.6" fill="#081226" stroke="#3D7BFF" stroke-width="1.5"/>
+</svg>

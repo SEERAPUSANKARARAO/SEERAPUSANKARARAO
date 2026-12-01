@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="306" viewBox="0 0 1280 306" role="img" aria-label="AI Resume Screening &amp; Matching System" font-family="'Segoe UI','SF Pro Display','Inter','Helvetica Neue',Helvetica,Arial,sans-serif">
+<title>AI Resume Screening &amp; Matching System</title><desc>Ranks the top 100 of 100,000 candidate profiles offline, with an evidence-cited reason for every pick.</desc>
+
+<defs>
+  <linearGradient id="pc03-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#040814"/><stop offset="0.55" stop-color="#081226"/><stop offset="1" stop-color="#121A2B"/>
+  </linearGradient>
+  <linearGradient id="pc03-accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#3D7BFF"/><stop offset="0.6" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/>
+  </linearGradient>
+  <linearGradient id="pc03-accent-v" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#3D7BFF"/>
+  </linearGradient>
+  <radialGradient id="pc03-halo" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="pc03-glow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+
+<rect width="1280" height="306" rx="22" fill="url(#pc03-bg)"/>
+<rect x="0.5" y="0.5" width="1279" height="305" rx="22" fill="none" stroke="#1B2C4F"/>
+
+<text x="44" y="150" font-size="132" font-weight="800" fill="none" stroke="url(#pc03-accent)" stroke-width="2" stroke-opacity="0.9">03</text>
+<text x="250" y="92" font-size="34" font-weight="700" fill="#E8F0FF">AI Resume Screening</text>
+<text x="250" y="134" font-size="34" font-weight="700" fill="#E8F0FF">&amp; Matching System</text>
+<text x="250" y="180" font-size="18" fill="#8CA0C4">Ranks the top 100 of 100,000 candidate profiles offline,</text>
+<text x="250" y="206" font-size="18" fill="#8CA0C4">with an evidence-cited reason for every pick.</text>
+<rect x="250" y="26" width="176" height="26" rx="13" fill="none" stroke="#22D3EE" stroke-opacity="0.7"/>
+<text x="338" y="44" font-size="13" letter-spacing="2" text-anchor="middle" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">PUBLIC REPOSITORY</text>
+<rect x="250" y="236" width="75" height="30" rx="15" fill="#0B1730" stroke="#3D7BFF" stroke-opacity="0.55"/><text x="287" y="256" font-size="15" text-anchor="middle" fill="#E8F0FF">Python</text><rect x="335" y="236" width="58" height="30" rx="15" fill="#0B1730" stroke="#3D7BFF" stroke-opacity="0.55"/><text x="364" y="256" font-size="15" text-anchor="middle" fill="#E8F0FF">BM25</text><rect x="403" y="236" width="123" height="30" rx="15" fill="#0B1730" stroke="#3D7BFF" stroke-opacity="0.55"/><text x="465" y="256" font-size="15" text-anchor="middle" fill="#E8F0FF">scikit-learn</text><rect x="536" y="236" width="83" height="30" rx="15" fill="#0B1730" stroke="#3D7BFF" stroke-opacity="0.55"/><text x="578" y="256" font-size="15" text-anchor="middle" fill="#E8F0FF">FastAPI</text><rect x="629" y="236" width="99" height="30" rx="15" fill="#0B1730" stroke="#3D7BFF" stroke-opacity="0.55"/><text x="678" y="256" font-size="15" text-anchor="middle" fill="#E8F0FF">Streamlit</text>
+<g><rect x="940.0" y="82" width="260" height="44" rx="10" fill="#3D7BFF" fill-opacity="0.28" stroke="#22D3EE" stroke-opacity="0.7"/><text x="1070" y="110" font-size="16" font-weight="700" text-anchor="middle" fill="#E8F0FF" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">100,000</text><path d="M1062 130l8 7 8-7" fill="none" stroke="#8B5CF6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="980.0" y="140" width="180" height="44" rx="10" fill="#3D7BFF" fill-opacity="0.5" stroke="#22D3EE" stroke-opacity="0.7"/><text x="1070" y="168" font-size="16" font-weight="700" text-anchor="middle" fill="#E8F0FF" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">~2,000</text><path d="M1062 188l8 7 8-7" fill="none" stroke="#8B5CF6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="1020.0" y="198" width="100" height="44" rx="10" fill="#3D7BFF" fill-opacity="0.85" stroke="#22D3EE" stroke-opacity="0.7"/><text x="1070" y="226" font-size="16" font-weight="700" text-anchor="middle" fill="#E8F0FF" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">100</text></g>
+</svg>

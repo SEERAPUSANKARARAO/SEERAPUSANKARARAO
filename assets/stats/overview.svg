@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="GitHub overview" font-family="'Segoe UI','SF Pro Display','Inter','Helvetica Neue',Helvetica,Arial,sans-serif">
+<title>GitHub overview</title><desc>Headline GitHub counts for the last twelve months</desc>
+
+<defs>
+  <linearGradient id="ov-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#040814"/><stop offset="0.55" stop-color="#081226"/><stop offset="1" stop-color="#121A2B"/>
+  </linearGradient>
+  <linearGradient id="ov-accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#3D7BFF"/><stop offset="0.6" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/>
+  </linearGradient>
+  <linearGradient id="ov-accent-v" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#3D7BFF"/>
+  </linearGradient>
+  <radialGradient id="ov-halo" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="ov-glow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+
+<rect width="1200" height="200" rx="18" fill="url(#ov-bg)"/>
+<rect x="0.5" y="0.5" width="1199" height="199" rx="18" fill="none" stroke="#1B2C4F"/>
+
+<text x="40" y="44" font-size="15" letter-spacing="3" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">GITHUB OVERVIEW</text>
+<rect x="44" y="68" width="212" height="100" rx="12" fill="#0B1730" stroke="#1B2C4F"/>
+<text x="64" y="118" font-size="40" font-weight="700" fill="#E8F0FF">16</text>
+<text x="64" y="146" font-size="14" fill="#8CA0C4">Public repositories</text>
+<rect x="64" y="156" width="36" height="3" rx="1.5" fill="url(#ov-accent)"/>
+<rect x="268" y="68" width="212" height="100" rx="12" fill="#0B1730" stroke="#1B2C4F"/>
+<text x="288" y="118" font-size="40" font-weight="700" fill="#E8F0FF">50</text>
+<text x="288" y="146" font-size="14" fill="#8CA0C4">Contributions, 12 mo</text>
+<rect x="288" y="156" width="36" height="3" rx="1.5" fill="url(#ov-accent)"/>
+<rect x="492" y="68" width="212" height="100" rx="12" fill="#0B1730" stroke="#1B2C4F"/>
+<text x="512" y="118" font-size="40" font-weight="700" fill="#E8F0FF">39</text>
+<text x="512" y="146" font-size="14" fill="#8CA0C4">Commits, 12 mo</text>
+<rect x="512" y="156" width="36" height="3" rx="1.5" fill="url(#ov-accent)"/>
+<rect x="716" y="68" width="212" height="100" rx="12" fill="#0B1730" stroke="#1B2C4F"/>
+<text x="736" y="118" font-size="40" font-weight="700" fill="#E8F0FF">5</text>
+<text x="736" y="146" font-size="14" fill="#8CA0C4">Repos with commits, 12 mo</text>
+<rect x="736" y="156" width="36" height="3" rx="1.5" fill="url(#ov-accent)"/>
+<rect x="940" y="68" width="212" height="100" rx="12" fill="#0B1730" stroke="#1B2C4F"/>
+<text x="960" y="118" font-size="40" font-weight="700" fill="#E8F0FF">14</text>
+<text x="960" y="146" font-size="14" fill="#8CA0C4">Days with activity, 12 mo</text>
+<rect x="960" y="156" width="36" height="3" rx="1.5" fill="url(#ov-accent)"/>
+<text x="1160" y="44" font-size="12" text-anchor="end" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">public activity · from the GitHub API · 2026-12-01</text>
+</svg>

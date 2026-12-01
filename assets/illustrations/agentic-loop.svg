@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="570" viewBox="0 0 1280 570" role="img" aria-label="The grounded agent loop" font-family="'Segoe UI','SF Pro Display','Inter','Helvetica Neue',Helvetica,Arial,sans-serif">
+<title>The grounded agent loop</title><desc>Plan, retrieve, act, verify, respond, with a person in the loop</desc>
+
+<defs>
+  <linearGradient id="loop-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#040814"/><stop offset="0.55" stop-color="#081226"/><stop offset="1" stop-color="#121A2B"/>
+  </linearGradient>
+  <linearGradient id="loop-accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#3D7BFF"/><stop offset="0.6" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/>
+  </linearGradient>
+  <linearGradient id="loop-accent-v" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#3D7BFF"/>
+  </linearGradient>
+  <radialGradient id="loop-halo" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="loop-glow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+
+<rect width="1280" height="570" rx="22" fill="url(#loop-bg)"/>
+<rect x="0.5" y="0.5" width="1279" height="569" rx="22" fill="none" stroke="#1B2C4F"/>
+
+<defs><marker id="loop-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#22D3EE"/></marker></defs>
+<text x="48" y="52" font-size="14" letter-spacing="4" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">DESIGN PRINCIPLE</text>
+<text x="48" y="92" font-size="30" font-weight="700" fill="#E8F0FF">The grounded agent loop</text>
+<path d="M367.7 194.8 A150 150 0 0 1 456.4 259.3" fill="none" stroke="#3D7BFF" stroke-width="2" marker-end="url(#loop-arr)"/>
+<path d="M479.7 331.0 A150 150 0 0 1 445.8 435.3" fill="none" stroke="#3D7BFF" stroke-width="2" marker-end="url(#loop-arr)"/>
+<path d="M384.8 479.6 A150 150 0 0 1 275.2 479.6" fill="none" stroke="#3D7BFF" stroke-width="2" marker-end="url(#loop-arr)"/>
+<path d="M214.2 435.3 A150 150 0 0 1 180.3 331.0" fill="none" stroke="#3D7BFF" stroke-width="2" marker-end="url(#loop-arr)"/>
+<path d="M203.6 259.3 A150 150 0 0 1 292.3 194.8" fill="none" stroke="#3D7BFF" stroke-width="2" marker-end="url(#loop-arr)"/>
+<circle cx="330.0" cy="190.0" r="36" fill="url(#loop-halo)"/>
+<circle cx="330.0" cy="190.0" r="28" fill="#081226" stroke="#22D3EE" stroke-width="2"/>
+<text x="330.0" y="197.0" font-size="20" font-weight="700" text-anchor="middle" fill="#E8F0FF" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">1</text>
+<text x="330.0" y="148.0" font-size="13" letter-spacing="2.5" text-anchor="middle" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">PLAN</text>
+<circle cx="472.7" cy="293.6" r="36" fill="url(#loop-halo)"/>
+<circle cx="472.7" cy="293.6" r="28" fill="#081226" stroke="#22D3EE" stroke-width="2"/>
+<text x="472.7" y="300.6" font-size="20" font-weight="700" text-anchor="middle" fill="#E8F0FF" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">2</text>
+<text x="514.7" y="298.6" font-size="13" letter-spacing="2.5" text-anchor="start" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">RETRIEVE</text>
+<circle cx="418.2" cy="461.4" r="36" fill="url(#loop-halo)"/>
+<circle cx="418.2" cy="461.4" r="28" fill="#081226" stroke="#22D3EE" stroke-width="2"/>
+<text x="418.2" y="468.4" font-size="20" font-weight="700" text-anchor="middle" fill="#E8F0FF" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">3</text>
+<text x="460.2" y="466.4" font-size="13" letter-spacing="2.5" text-anchor="start" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">ACT</text>
+<circle cx="241.8" cy="461.4" r="36" fill="url(#loop-halo)"/>
+<circle cx="241.8" cy="461.4" r="28" fill="#081226" stroke="#22D3EE" stroke-width="2"/>
+<text x="241.8" y="468.4" font-size="20" font-weight="700" text-anchor="middle" fill="#E8F0FF" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">4</text>
+<text x="199.8" y="466.4" font-size="13" letter-spacing="2.5" text-anchor="end" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">VERIFY</text>
+<circle cx="187.3" cy="293.6" r="36" fill="url(#loop-halo)"/>
+<circle cx="187.3" cy="293.6" r="28" fill="#081226" stroke="#22D3EE" stroke-width="2"/>
+<text x="187.3" y="300.6" font-size="20" font-weight="700" text-anchor="middle" fill="#E8F0FF" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">5</text>
+<text x="145.3" y="298.6" font-size="13" letter-spacing="2.5" text-anchor="end" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">RESPOND</text>
+<circle cx="330" cy="340" r="62" fill="none" stroke="#8B5CF6" stroke-opacity="0.7" stroke-dasharray="4 6"/>
+<text x="330" y="336" font-size="13" letter-spacing="2" text-anchor="middle" fill="#E8F0FF" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">HUMAN</text>
+<text x="330" y="356" font-size="13" letter-spacing="2" text-anchor="middle" fill="#E8F0FF" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">IN THE LOOP</text>
+<text x="700" y="170" font-size="15" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">01</text>
+<text x="744" y="170" font-size="23" font-weight="700" fill="#E8F0FF">Plan</text>
+<text x="744" y="198" font-size="16" fill="#8CA0C4">Decompose the request; allow only registered, read-only tools.</text>
+<rect x="700" y="216" width="540" height="1" fill="#1B2C4F"/>
+<text x="700" y="242" font-size="15" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">02</text>
+<text x="744" y="242" font-size="23" font-weight="700" fill="#E8F0FF">Retrieve</text>
+<text x="744" y="270" font-size="16" fill="#8CA0C4">Pull evidence from approved sources: vectors, keywords, SQL.</text>
+<rect x="700" y="288" width="540" height="1" fill="#1B2C4F"/>
+<text x="700" y="314" font-size="15" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">03</text>
+<text x="744" y="314" font-size="23" font-weight="700" fill="#E8F0FF">Act</text>
+<text x="744" y="342" font-size="16" fill="#8CA0C4">Call deterministic tools. The model never does the arithmetic.</text>
+<rect x="700" y="360" width="540" height="1" fill="#1B2C4F"/>
+<text x="700" y="386" font-size="15" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">04</text>
+<text x="744" y="386" font-size="23" font-weight="700" fill="#E8F0FF">Verify</text>
+<text x="744" y="414" font-size="16" fill="#8CA0C4">Validators check citations, numbers and policy before output.</text>
+<rect x="700" y="432" width="540" height="1" fill="#1B2C4F"/>
+<text x="700" y="458" font-size="15" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">05</text>
+<text x="744" y="458" font-size="23" font-weight="700" fill="#E8F0FF">Respond</text>
+<text x="744" y="486" font-size="16" fill="#8CA0C4">Show the answer with its evidence; a person approves actions.</text>
+</svg>
