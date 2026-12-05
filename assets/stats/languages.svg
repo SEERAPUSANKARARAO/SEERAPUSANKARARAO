@@ -23,7 +23,7 @@
 <rect x="0.5" y="0.5" width="1199" height="365" rx="18" fill="none" stroke="#1B2C4F"/>
 
 <text x="40" y="44" font-size="15" letter-spacing="3" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">LANGUAGES</text>
-<text x="1160" y="44" font-size="12" text-anchor="end" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">by code size · public, non-fork repos · notebooks excluded · 2026-12-04</text>
+<text x="1160" y="44" font-size="12" text-anchor="end" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">by code size · public, non-fork repos · notebooks excluded · 2026-12-05</text>
 <text x="40" y="98" font-size="17" fill="#E8F0FF">Python</text>
 <rect x="230" y="84" width="800" height="18" rx="9" fill="#0B1730" stroke="#1B2C4F"/>
 <rect x="230" y="84" width="619" height="18" rx="9" fill="url(#lg-accent)"/>
