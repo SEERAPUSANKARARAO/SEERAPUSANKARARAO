@@ -224,11 +224,11 @@ flowchart LR
 <!--RECENT_START-->
 | Repository | Updated | What it is |
 |---|---|---|
+| [dashguard-console](https://github.com/SEERAPUSANKARARAO/dashguard-console) | 2026&#8209;12&#8209;08 | Read-only web viewer for DashGuard Bench (Innodata AI Hackathon 2026 |
 | [dashguard-bench](https://github.com/SEERAPUSANKARARAO/dashguard-bench) | 2026&#8209;12&#8209;06 | - |
 | [vyapora](https://github.com/SEERAPUSANKARARAO/vyapora) | 2026&#8209;11&#8209;30 | Merchant intelligence platform for Indian small merchants: tested analytics, payment reconciliation |
 | [rfp-azentio](https://github.com/SEERAPUSANKARARAO/rfp-azentio) | 2026&#8209;10&#8209;31 | Grounded RFP response agent: drafts only from approved sources, cites every claim |
 | [TBX-hack](https://github.com/SEERAPUSANKARARAO/TBX-hack) | 2026&#8209;09&#8209;05 | FinQuery AI: ask plain-English questions about bank transactions |
-| [cash-flow-copilot](https://github.com/SEERAPUSANKARARAO/cash-flow-copilot) | 2026&#8209;07&#8209;27 | Forecasts a small business's cash crunch 60 days out and drafts the invoice reminders that prevent it |
 <!--RECENT_END-->
 
 <a name="connect"></a>

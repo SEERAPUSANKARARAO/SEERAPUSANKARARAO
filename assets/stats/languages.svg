@@ -23,23 +23,23 @@
 <rect x="0.5" y="0.5" width="1199" height="365" rx="18" fill="none" stroke="#1B2C4F"/>
 
 <text x="40" y="44" font-size="15" letter-spacing="3" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">LANGUAGES</text>
-<text x="1160" y="44" font-size="12" text-anchor="end" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">by code size · public, non-fork repos · notebooks excluded · 2026-12-07</text>
+<text x="1160" y="44" font-size="12" text-anchor="end" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">by code size · public, non-fork repos · notebooks excluded · 2026-12-08</text>
 <text x="40" y="98" font-size="17" fill="#E8F0FF">Python</text>
 <rect x="230" y="84" width="800" height="18" rx="9" fill="#0B1730" stroke="#1B2C4F"/>
-<rect x="230" y="84" width="440" height="18" rx="9" fill="url(#lg-accent)"/>
-<text x="1054" y="99" font-size="16" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">54.9%</text>
+<rect x="230" y="84" width="375" height="18" rx="9" fill="url(#lg-accent)"/>
+<text x="1054" y="99" font-size="16" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">46.8%</text>
 <text x="40" y="144" font-size="17" fill="#E8F0FF">HTML</text>
 <rect x="230" y="130" width="800" height="18" rx="9" fill="#0B1730" stroke="#1B2C4F"/>
-<rect x="230" y="130" width="257" height="18" rx="9" fill="url(#lg-accent)"/>
-<text x="1054" y="145" font-size="16" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">32.1%</text>
+<rect x="230" y="130" width="342" height="18" rx="9" fill="url(#lg-accent)"/>
+<text x="1054" y="145" font-size="16" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">42.7%</text>
 <text x="40" y="190" font-size="17" fill="#E8F0FF">TypeScript</text>
 <rect x="230" y="176" width="800" height="18" rx="9" fill="#0B1730" stroke="#1B2C4F"/>
-<rect x="230" y="176" width="75" height="18" rx="9" fill="url(#lg-accent)"/>
-<text x="1054" y="191" font-size="16" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">9.4%</text>
+<rect x="230" y="176" width="57" height="18" rx="9" fill="url(#lg-accent)"/>
+<text x="1054" y="191" font-size="16" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">7.2%</text>
 <text x="40" y="236" font-size="17" fill="#E8F0FF">JavaScript</text>
 <rect x="230" y="222" width="800" height="18" rx="9" fill="#0B1730" stroke="#1B2C4F"/>
-<rect x="230" y="222" width="21" height="18" rx="9" fill="url(#lg-accent)"/>
-<text x="1054" y="237" font-size="16" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">2.6%</text>
+<rect x="230" y="222" width="19" height="18" rx="9" fill="url(#lg-accent)"/>
+<text x="1054" y="237" font-size="16" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">2.4%</text>
 <text x="40" y="282" font-size="17" fill="#E8F0FF">CSS</text>
 <rect x="230" y="268" width="800" height="18" rx="9" fill="#0B1730" stroke="#1B2C4F"/>
 <rect x="230" y="268" width="6" height="18" rx="9" fill="url(#lg-accent)"/>

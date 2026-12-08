@@ -24,24 +24,24 @@
 
 <text x="40" y="44" font-size="15" letter-spacing="3" fill="#22D3EE" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">GITHUB OVERVIEW</text>
 <rect x="44" y="68" width="212" height="100" rx="12" fill="#0B1730" stroke="#1B2C4F"/>
-<text x="64" y="118" font-size="40" font-weight="700" fill="#E8F0FF">17</text>
+<text x="64" y="118" font-size="40" font-weight="700" fill="#E8F0FF">18</text>
 <text x="64" y="146" font-size="14" fill="#8CA0C4">Public repositories</text>
 <rect x="64" y="156" width="36" height="3" rx="1.5" fill="url(#ov-accent)"/>
 <rect x="268" y="68" width="212" height="100" rx="12" fill="#0B1730" stroke="#1B2C4F"/>
-<text x="288" y="118" font-size="40" font-weight="700" fill="#E8F0FF">62</text>
+<text x="288" y="118" font-size="40" font-weight="700" fill="#E8F0FF">79</text>
 <text x="288" y="146" font-size="14" fill="#8CA0C4">Contributions, 12 mo</text>
 <rect x="288" y="156" width="36" height="3" rx="1.5" fill="url(#ov-accent)"/>
 <rect x="492" y="68" width="212" height="100" rx="12" fill="#0B1730" stroke="#1B2C4F"/>
-<text x="512" y="118" font-size="40" font-weight="700" fill="#E8F0FF">50</text>
+<text x="512" y="118" font-size="40" font-weight="700" fill="#E8F0FF">66</text>
 <text x="512" y="146" font-size="14" fill="#8CA0C4">Commits, 12 mo</text>
 <rect x="512" y="156" width="36" height="3" rx="1.5" fill="url(#ov-accent)"/>
 <rect x="716" y="68" width="212" height="100" rx="12" fill="#0B1730" stroke="#1B2C4F"/>
-<text x="736" y="118" font-size="40" font-weight="700" fill="#E8F0FF">6</text>
+<text x="736" y="118" font-size="40" font-weight="700" fill="#E8F0FF">7</text>
 <text x="736" y="146" font-size="14" fill="#8CA0C4">Repos with commits, 12 mo</text>
 <rect x="736" y="156" width="36" height="3" rx="1.5" fill="url(#ov-accent)"/>
 <rect x="940" y="68" width="212" height="100" rx="12" fill="#0B1730" stroke="#1B2C4F"/>
-<text x="960" y="118" font-size="40" font-weight="700" fill="#E8F0FF">17</text>
+<text x="960" y="118" font-size="40" font-weight="700" fill="#E8F0FF">18</text>
 <text x="960" y="146" font-size="14" fill="#8CA0C4">Days with activity, 12 mo</text>
 <rect x="960" y="156" width="36" height="3" rx="1.5" fill="url(#ov-accent)"/>
-<text x="1160" y="44" font-size="12" text-anchor="end" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">public activity · from the GitHub API · 2026-12-07</text>
+<text x="1160" y="44" font-size="12" text-anchor="end" fill="#8CA0C4" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace">public activity · from the GitHub API · 2026-12-08</text>
 </svg>
